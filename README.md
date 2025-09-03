@@ -11,6 +11,16 @@ This project is a step toward answering that. By combining electricity consumpti
 
 ---
 
+## 🌍 Leading Countries Using AI in Energy Management  
+
+- 🇺🇸 **United States** → Utilities like Duke Energy and NextEra use AI for demand forecasting, renewable energy integration, and predictive maintenance across large-scale power grids.  
+
+- 🇪🇸 **Spain (Iberdrola)** → Runs AI platforms that forecast wind and solar generation in real time, directly supporting grid balancing and blackout prevention.  
+
+- 🇨🇳 **China (State Grid Corporation)** → The world’s largest power company, deploying AI at national scale for demand prediction, fault detection, and renewable energy management.
+
+---
+
 ## 🎯 Objectives  
 - Predict short-term and day-ahead electricity demand.  
 - Identify peak load times to help prevent widespread blackouts.  
@@ -21,7 +31,7 @@ This project is a step toward answering that. By combining electricity consumpti
 
 ## ⚙️ Methodology  
 1. **Data Collection**  
-   - Electricity load & price data.  
+   - Electricity load & price data.
    - Weather features: temperature, humidity, wind, solar, etc.  
 
 2. **Feature Engineering**  
