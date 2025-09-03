@@ -11,6 +11,10 @@ This project is a step toward answering that. By combining electricity consumpti
 
 ---
 
+Due to limited access to Iranian data, this project was carried out using Spanish data. However, the core idea is the same, and with access to Iranian data, the same approach could be applied.
+
+---
+
 ## 🌍 Leading Countries Using AI in Energy Management  
 
 - 🇺🇸 **United States** → Utilities like Duke Energy and NextEra use AI for demand forecasting, renewable energy integration, and predictive maintenance across large-scale power grids.  
