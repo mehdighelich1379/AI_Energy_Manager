@@ -291,4 +291,13 @@ The actual peak happened at **hour 20**, with **35725 MW**.
 The model predicted the peak at the **same hour**, with **35357 MW**.  
 The error was only **368 MW (-1.03%)**, which is very small and acceptable.  
 
+---
+
+---
+
+## 📬 Contact  
+
+If you are interested in this project or would like to collaborate, feel free to connect with me:  
+
+🔗 [LinkedIn](https://www.linkedin.com/in/mehdighelich)  
 
