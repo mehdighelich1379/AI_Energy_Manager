@@ -73,39 +73,6 @@ Due to limited access to Iranian data, this project was carried out using Spanis
 
 ---
 
-## 📊 Results  
-
-### 🔹 1-Hour Ahead Forecast  
-- LSTM → MAE: **460.9**, RMSE: **684.5**, R²: **0.9771**, MAPE: **1.62%**  
-- Naive → MAE: 1985.1, RMSE: 2586.8, R²: 0.6722, MAPE: 7.05%  
-
-✅ LSTM reduces error by more than 75% compared to naive.  
-
----
-
-### 🔹 6-Hour Ahead Forecast  
-- LSTM → MAE: **1071.7**, RMSE: **1567.1**, R²: **0.8797**, MAPE: **3.76%**  
-- Naive → MAE: 4947.0, RMSE: 6124.1, R²: -0.8374, MAPE: 17.79%  
-
-✅ Model is highly effective in capturing medium-term dynamics.  
-
----
-
-### 🔹 24-Hour Ahead (t+24, next-day same hour)  
-- MAE: **1652.3**, RMSE: **2374.7**, R²: **0.7240**  
-
----
-
-### 🔹 24-Hour Multi-step Forecast (Profile)  
-- MAE@24h: **1674.6**, RMSE@24h: **2407.4**, R²@24h: **0.7159**  
-- Peak Forecast: **35,357 MW at hour 20**  
-- Actual Peak: **35,725 MW at hour 20**  
-- Peak Error: **-368 MW (-1.03%)**  
-
-✅ Peak load forecasting is highly accurate, error ~1%.  
-
----
-
 ## 📂 Project Structure  
 
 ```bash
@@ -165,6 +132,41 @@ AI_Energy_Manager/
 └── README.md
 
 ```
+
+---
+
+## 📊 Results  
+
+### 🔹 1-Hour Ahead Forecast  
+- LSTM → MAE: **460.9**, RMSE: **684.5**, R²: **0.9771**, MAPE: **1.62%**  
+- Naive → MAE: 1985.1, RMSE: 2586.8, R²: 0.6722, MAPE: 7.05%  
+
+✅ LSTM reduces error by more than 75% compared to naive.  
+
+---
+
+### 🔹 6-Hour Ahead Forecast  
+- LSTM → MAE: **1071.7**, RMSE: **1567.1**, R²: **0.8797**, MAPE: **3.76%**  
+- Naive → MAE: 4947.0, RMSE: 6124.1, R²: -0.8374, MAPE: 17.79%  
+
+✅ Model is highly effective in capturing medium-term dynamics.  
+
+---
+
+### 🔹 24-Hour Ahead (t+24, next-day same hour)  
+- MAE: **1652.3**, RMSE: **2374.7**, R²: **0.7240**  
+
+---
+
+### 🔹 24-Hour Multi-step Forecast (Profile)  
+- MAE@24h: **1674.6**, RMSE@24h: **2407.4**, R²@24h: **0.7159**  
+- Peak Forecast: **35,357 MW at hour 20**  
+- Actual Peak: **35,725 MW at hour 20**  
+- Peak Error: **-368 MW (-1.03%)**  
+
+✅ Peak load forecasting is highly accurate, error ~1%.  
+
+---
 
 ## 🖼️ Reports & Visualizations  
 
