@@ -1,6 +1,6 @@
 # ⚡ AI Energy Manager  
 
-##  Story & Motivation  
+## 📖 Story & Motivation  
 In advanced countries, Artificial Intelligence is already being used to predict electricity demand and manage power grids more efficiently. This prevents blackouts, optimizes the use of resources, and reduces costs.  
 
 ### 📉 The Reality of Power Outages in Iran
