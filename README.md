@@ -3,6 +3,23 @@
 ## 📖 Story & Motivation  
 In advanced countries, Artificial Intelligence is already being used to predict electricity demand and manage power grids more efficiently. This prevents blackouts, optimizes the use of resources, and reduces costs.  
 
+### 📉 The Reality of Power Outages in Iran
+
+The importance of this project becomes clearer when looking at real statistics of electricity blackouts in Iran:
+
+- In **summer 2024 (1403)**, the country faced an **electricity shortage of about 14,000 MW** — equivalent to twice the total electricity production of a neighboring country like Azerbaijan.  
+
+- In **winter 2024**, a natural gas shortage forced the government to shut down **schools, offices, shopping centers, and even highways in 23 provinces**.  
+
+- In **summer 2025 (1404)**, people experienced **daily blackouts lasting up to 4 hours without prior notice**, despite the government’s official policy of capping outages at 2 hours.  
+
+- **Inequality in blackouts:** In Tehran, **northern districts** experienced only about **1% of outages**, while **southern districts** endured more than **30%**.  
+
+- To reduce stress on the grid, the government **repeatedly closed banks and public offices nationwide**, for example in **August 2026 (Mordad 1405)**.  
+
+➡️ These figures show that **smart energy management and electricity demand forecasting are urgent and vital needs for Iran**.  
+
+
 In Iran, we often face blackouts during hot summers or cold winters, when electricity demand reaches its peak. The question we asked was:  
 
 👉 *Can we also use AI to anticipate these peaks and manage our energy better?*  
@@ -300,4 +317,3 @@ The error was only **368 MW (-1.03%)**, which is very small and acceptable.
 If you are interested in this project or would like to collaborate, feel free to connect with me:  
 
 🔗 [LinkedIn](https://www.linkedin.com/in/mehdighelich)  
-
