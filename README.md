@@ -105,9 +105,7 @@ AI_Energy_Manager/
 │   │   └── lstm_hourly.ipynb
 │   │
 │   ├── PeakForecast_24h/
-│   │   └── lstm_24h.ipynb
-│   │
-│   └── 04_Model_Building.ipynb
+│       └── lstm_24h.ipynb 
 │
 ├── reports/                  
 │   ├── average_generation.png
